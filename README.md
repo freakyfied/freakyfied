@@ -21,4 +21,6 @@ And all I ever wanna do is sit in my room
 
 And watch Spiderman lose to Dr. Doom" /lyr
 
+![](https://files.catbox.moe/mr4i42.png)
+
 
